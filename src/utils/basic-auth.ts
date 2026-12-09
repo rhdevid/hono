@@ -1,7 +1,7 @@
 import { decodeBase64 } from './encode'
 
 const CREDENTIALS_REGEXP = /^ *(?:[Bb][Aa][Ss][Ii][Cc]) +([A-Za-z0-9._~+/-]+=*) *$/
-const USER_PASS_REGEXP = /^([^:]*):(.*)$/
+const USER_PASS_REGEXP = /^([^:]*):(.*)$/s
 const utf8Decoder = new TextDecoder()
 
 export type Auth = (req: Request) => { username: string; password: string } | undefined
